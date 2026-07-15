@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent location-based social, rideshare, and group-chat product concept.">
+  <title>Grinder — Connect, Ride, Gather</title>
+  <style>
+    :root{color-scheme:dark;--lime:#d8ff3e;--ink:#f7f6ef;--muted:#a6a89f;--line:#30342c;--surface:#171915}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0c0d0b;color:var(--ink);font-family:Arial,sans-serif}a{color:inherit;text-decoration:none}
+    header{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(20px,5vw,72px);background:#0c0d0be8;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    .brand{font-weight:900;letter-spacing:-.06em;font-size:1.55rem}.brand span,.eyebrow,.number{color:var(--lime)}nav{display:flex;gap:22px;color:var(--muted)}
+    .hero{min-height:72vh;display:grid;align-content:center;padding:72px clamp(20px,8vw,120px);background:radial-gradient(circle at 80% 20%,#d8ff3e2e,transparent 28%),radial-gradient(circle at 15% 85%,#ff75481f,transparent 30%)}
+    .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}h1{max-width:980px;margin:16px 0 20px;font-size:clamp(3rem,9vw,7.5rem);line-height:.88;letter-spacing:-.075em}
+    .hero p{max-width:650px;margin:0;color:var(--muted);font-size:clamp(1rem,2vw,1.3rem);line-height:1.6}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.button{padding:14px 20px;border:1px solid var(--line);border-radius:999px;font-weight:800}.primary{background:var(--lime);color:#0c0d0b;border-color:var(--lime)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:24px clamp(20px,5vw,72px) 84px}.card{min-height:260px;padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--surface)}.number{font:800 .8rem/1 monospace}h2{margin:52px 0 12px;font-size:2rem}.card p{margin:0;color:var(--muted);line-height:1.6}
+    footer{display:flex;justify-content:space-between;gap:20px;padding:28px clamp(20px,5vw,72px);border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}@media(max-width:760px){nav{display:none}.features{grid-template-columns:1fr}.hero{min-height:68vh}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="#">GRINDER<span>.</span></a><nav aria-label="Main navigation"><a href="#nearby">Nearby</a><a href="#rides">Rides</a><a href="#groups">Groups</a></nav></header>
+  <main>
+    <section class="hero"><div class="eyebrow">A community mobility concept</div><h1>Connect. Ride. Gather.</h1><p>Discover people nearby, coordinate shared rides, and build group conversations around places, events, and communities.</p><div class="actions"><a class="button primary" href="#nearby">Explore the concept</a><a class="button" href="https://github.com/Reinheitsg-botTle/index.html">View on GitHub</a></div></section>
+    <section class="features" aria-label="Product features">
+      <article class="card" id="nearby"><div class="number">01 / NEARBY</div><h2>The grid</h2><p>A fast, location-aware view of people, activities, and opportunities nearby.</p></article>
+      <article class="card" id="rides"><div class="number">02 / RIDES</div><h2>Move together</h2><p>Coordinate community rides with destinations, departure times, available seats, and secure reservations.</p></article>
+      <article class="card" id="groups"><div class="number">03 / GROUPS</div><h2>Find your people</h2><p>Create group chats for neighborhoods, events, shared interests, and trips.</p></article>
+    </section>
+  </main>
+  <footer><span>© 2026 Grinder concept</span><span>Independent portfolio demonstration. Not affiliated with Grindr LLC.</span></footer>
+</body>
+</html>
